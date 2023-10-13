@@ -1,6 +1,6 @@
 This is a guide for getting login credentials manually, which is needed for distributions of this program which have Qt's web engine disabled. This guide will be for Firefox, but there will likely be a lot of overlap with Chromium-based browsers (Chrome, Brave, blablabla) anyway.
 
-**This process is complex. Good thing is after doing it once, you don't need to do it again unless you want to switch accounts.**
+**This process is complex. Good thing is after doing it once, you don't need to do it again unless you want to add another account.**
 
 ## Getting the Credentials
 See [this page](https://github.com/BowDown097/innertube-qt/blob/master/DOXYGEN_MAINPAGE.md#getting-the-credentials).
